@@ -62,7 +62,7 @@ instead of:
     *NOR:    °something's pressed h⌈  ole ⌉s for the::re°≈  
     *CHR:                          ⌊°°hm°°⌋ 
 
-Although the latter is clearly more readable in terms of a graphical representation - it renders the word 'holes' unsearchable. However, for publication, the data can always be re-arranged later for greater readability. 
+Although the latter is clearly more readable in terms of a graphical representation - it renders the word 'holes' unavailable via lexical search. For publication, the spacing can always be re-arranged for greater readability. 
 
 ### Non-standard orthography
 
