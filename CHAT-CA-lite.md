@@ -78,7 +78,6 @@ If, however, the participants themselves are making an issue of not sticking to 
 
     it's cos [: it's because]
 
-If you are using standard [square] braces to show overlap (see below) then this is somewhat ambiguous
 A search by the TalkBank search engine can then target the replacement lexeme. 
 
 ### Timings 
