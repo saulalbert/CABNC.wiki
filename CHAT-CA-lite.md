@@ -48,9 +48,8 @@ When marking overlaps, either with CLAN's overlap markers:  ⌈ ⌉  for the top
 
 For example, a pair of overlapping turns in [one of the CABNC transcripts](https://github.com/saulalbert/CABNC/blob/master/data/cabnc_chat/KBK_11.cha) could be re-transcribed manually like so:
 
-`*NOR:    those co⌈lours    ⌉ are- (.) ⌈n o t t̲ ̲o̲ ̲o̲ b a : d. they're no-`
-
-`*CHR:            ⌊hmm?     ⌋          ⌊(hm) no problem the̲::̲re?`
+    *NOR:    those co⌈lours    ⌉ are- (.) ⌈n o t t̲ ̲o̲ ̲o̲ b a : d. they're no- 
+    *CHR:            ⌊hmm?     ⌋          ⌊(hm) no problem the̲::̲re?  
 
 ([Listen to the audio here](http://bnc.phon.ox.ac.uk/data/021A-C0897X0020XX-AAZZP0.wav?t=421.000,424.000))
 
