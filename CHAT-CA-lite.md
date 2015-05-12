@@ -3,12 +3,12 @@ This document is a request for comments and a description of a proposed transcri
 ## Overview of CHAT-CA-lite
 
 CHAT-CA-lite is a computer-readable transcription format that sticks as closely as possible to the visual appearance and widespread conventions of  [Jeffersonian CA transcription](http://homepages.lboro.ac.uk/~ssca1/notation.htm). 
-
+g
 It is designed to be compatible with the CLAN transcription editor, and to enable automatic conversion to [CHAT-CA](http://talkbank.org/CABank/codes.html) and other formats such as ELAN (already enabled by the CLAN project)
 
 ### Methodology 
 
-This page outlines CHAT-CA-lite, concentrating on how it differs from both conventional Jeffersonian transcription and from the existing CHAT-CA format. The intention is to adhere as closely as possible to [Alexa Hepburn and Galina Bolden's 2013 guidelines for transcriptionists](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription), while making sure that transcripts remain machine-readable.
+This page outlines CHAT-CA-lite, concentrating on how it differs from both conventional Jeffersonian transcription and from the existing CHAT-CA format. The intention is to adhere as closely as possible to [Alexa Hepburn and Galina Bolden's 2013 chapter on transcription in the Handbook of Conversation Analysis](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription), while making sure that transcripts remain machine-readable.
 
 ### Request for comments
 
