@@ -32,9 +32,13 @@ Using turn-initial capitalisation can make your transcripts more lay-readable, b
 
 ### Overlaps
 
-When marking overlaps, use CLAN's overlap markers:  ⌈ ⌉  for the top row and  ⌋ ⌊ for the bottom row as standard square brackets [ and ] are more ambiguous and can easily be confused with CHAT-CA's use of square braces for [^ comments] and other non-transcript information.
+#### Use ceil and floor characters instead of [ and ]
 
-However, even if you are using standard [ brackets ], the key point is to ensure that spaces are not used to 'fill in the gaps' to enhance the visual representation of the temporal relationships:
+When marking overlaps, use CLAN's overlap markers:  ⌈ ⌉  for the top row and  ⌋ ⌊ for the bottom row instead of standard square brackets: [ and ] which are more ambiguous in multiple rows of overlap, and can easily be confused with CHAT-CA's use of square braces for [^ comments] and other non-transcript information.
+
+#### Do not space out words to show their length
+
+Please ensure that spaces are not used to to enhance the visual representation of the temporal relationships between speaker overlap timings.
 
 For example, a pair of overlapping turns in [one of the CABNC transcripts](https://github.com/saulalbert/CABNC/blob/master/data/cabnc_chat/KBK_11.cha) could be re-transcribed manually like so:
 
