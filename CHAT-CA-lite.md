@@ -1,11 +1,10 @@
 This document is a request for comments and a description of a proposed transcription format for the CABNC project. Please give feedback by [submitting an issue via github](https://help.github.com/articles/creating-an-issue/) or emailing [saul.albert@gmail.com](mailto:saul.albert@gmail.com).
 
-__TOC__
 
 ## Overview of CHAT-CA-lite
 
 CHAT-CA-lite is a computer-readable transcription format that sticks as closely as possible to the visual appearance and widespread conventions of  [Jeffersonian CA transcription](http://homepages.lboro.ac.uk/~ssca1/notation.htm). 
-g
+
 It is designed to be compatible with the CLAN transcription editor, and to enable automatic conversion to [CHAT-CA](http://talkbank.org/CABank/codes.html) and other formats such as ELAN (already enabled by the CLAN project)
 
 ### Methodology 
