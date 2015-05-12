@@ -29,25 +29,12 @@ The modifications to those guidelines to conform to CHAT-CA-lite are as follows:
 
 Using turn-initial capitalisation can make your transcripts more lay-readable, but it introduces ambiguities into the transcript that cannot be resolved in computational analysis. Do not capitalise the first word in each turn - CABNC transcripts can be modified for publication in a separate document or collections file.
 
-### Non-standard orthography
-
-For the purposes of searching large corpora, it is essential to maintain the recoverability of lexemes. Therefore, please try to stick to to standard orthography. However, there are some cases where non-standard orthography may be required:
-
-#### Some considerations:
-
-If a word sounds like it is being cut short (e.g. it sounds like "it's cos" instead of "it's because", you may be able to hear that it is actually pronounced by the participant, but simply spoken very fast, so consider using:
-
-    >>it's because<<
-
-If, however, the participants themselves are making an issue of not sticking to standard pronunciation e.g. putting on an accent, doing reported speech, or the pronunciation is otherwise relevant interactionally, use this replacement format:
-
-    it's cos [: it's because]
-
-A search by the TalkBank search engine can then target the replacement lexeme. 
 
 ### Overlaps
 
-When marking overlaps, either with CLAN's overlap markers:  ⌈ ⌉  for the top row and  ⌋ ⌊ for the bottom row, or with square brackets [ and ] for both, the key point is to ensure that spaces are not used to 'fill in the gaps' to enhance the visual representation of the temporal relationships:
+When marking overlaps, use CLAN's overlap markers:  ⌈ ⌉  for the top row and  ⌋ ⌊ for the bottom row as standard square brackets [ and ] are more ambiguous and can easily be confused with CHAT-CA's use of square braces for [^ comments] and other non-transcript information.
+
+However, even if you are using standard [ brackets ], the key point is to ensure that spaces are not used to 'fill in the gaps' to enhance the visual representation of the temporal relationships:
 
 For example, a pair of overlapping turns in [one of the CABNC transcripts](https://github.com/saulalbert/CABNC/blob/master/data/cabnc_chat/KBK_11.cha) could be re-transcribed manually like so:
 
@@ -72,6 +59,23 @@ instead of:
     *CHR:                          ⌊°°hm°°⌋ 
 
 Although the latter is clearly more readable in terms of a graphical representation - it renders the word 'holes' unsearchable. However, for publication, the data can always be re-arranged later for greater readability. 
+
+### Non-standard orthography
+
+For the purposes of searching large corpora, it is essential to maintain the recoverability of lexemes. Therefore, please try to stick to to standard orthography. However, there are some cases where non-standard orthography may be required:
+
+#### Some considerations:
+
+If a word sounds like it is being cut short (e.g. it sounds like "it's cos" instead of "it's because", you may be able to hear that it is actually pronounced by the participant, but simply spoken very fast, so consider using:
+
+    >>it's because<<
+
+If, however, the participants themselves are making an issue of not sticking to standard pronunciation e.g. putting on an accent, doing reported speech, or the pronunciation is otherwise relevant interactionally, use this replacement format:
+
+    it's cos [: it's because]
+
+If you are using standard [square] braces to show overlap (see below) then this is somewhat ambiguous
+A search by the TalkBank search engine can then target the replacement lexeme. 
 
 ### Timings 
 
