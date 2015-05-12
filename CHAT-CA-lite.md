@@ -1,10 +1,81 @@
-[CHAT-CA uses its own version of Jeffersonian symbols and coding standards](http://talkbank.org/CABank/codes.html) to be more robust for computerized analysis. However, given the aims of the CABNC project, it's important that the transcripts are immediately recognizable and (close to) publishable as CA transcriptions in order to engage a community of CA transcriptionists.
+This document is a request for comments and a description of a proposed transcription format for the CABNC project. Please give feedback by [submitting an issue via github](https://help.github.com/articles/creating-an-issue/) or emailing [saul.albert@gmail.com](mailto:saul.albert@gmail.com).
 
-This page describes a possible CHAT-CA-lite format that will keep as much of the surface appearance of a Jeffersonian CA transcript while maintaining the possibility of automated conversion to CHAT-CA - and crucially - avoiding introducing ambiguities that would be impossible to rectify algorithmically.
+## Overview of CHAT-CA-lite
 
-For the moment, this page is just a listing of the issues until a format can be developed.
+CHAT-CA-lite is a computer-readable transcription format that sticks as closely as possible to the visual appearance and widespread conventions of  [Jeffersonian CA transcription](http://homepages.lboro.ac.uk/~ssca1/notation.htm). 
 
-## Issues for discussion
+It is designed to be compatible with the CLAN transcription editor, and to enable automatic conversion to [CHAT-CA](http://talkbank.org/CABank/codes.html) and other formats such as ELAN (already enabled by the CLAN project)
+
+### Methodology 
+
+This page outlines CHAT-CA-lite, concentrating on how it differs from both conventional Jeffersonian transcription and from the existing CHAT-CA format. The intention is to adhere as closely as possible to [Alexa Hepburn and Galina Bolden's 2013 guidelines for transcriptionists](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription), while making sure that transcripts remain machine-readable.
+
+### Request for comments
+
+This document's purpose is to gather feedback from analysts in order to arrive at a set of modified guidelines for CA transcribers contributing to the CABNC project. 
+
+Then some transcriptions can be done using these guidelines, and then evaluated by analysts before a final set of guidelines and file format is established.
+
+## Guidelines for transcribers
+
+If you are a CA transcriber using Jeffersonian transcription, please give feedback on this section of the document.
+
+The conventions outlined in [Hepburn & Bolden (2013)](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription) are the basis for these guidelines. Please refer to that document for basic transcription conventions.
+
+The modifications to those guidelines to conform to CHAT-CA-lite are as follows:
+
+###  Turn-initial capitalisation.
+
+Using turn-initial capitalisation can make your transcripts more lay-readable, but it introduces ambiguities into the transcript that cannot be resolved in computational analysis. Do not capitalise the first word in each turn - CABNC transcripts can be modified for publication in a separate document or collections file.
+
+### Non-standard orthography
+
+For the purposes of searching large corpora, it is essential to maintain the recoverability of lexemes. Therefore, please try to stick to to standard orthography. However, there are some cases where non-standard orthography may be required:
+
+#### Some considerations:
+
+If a word sounds like it is being cut short (e.g. it sounds like "it's cos" instead of "it's because", you may be able to hear that it is actually pronounced by the participant, but simply spoken very fast, so consider using:
+
+    >>it's because<<.
+
+If, however, the participants themselves are making an issue of not sticking to standard pronunciation e.g. putting on an accent, doing reported speech, or the pronunciation is otherwise relevant interactionally, use this replacement format:
+
+    it's cos [: it's because].
+
+### Overlaps
+
+When marking overlaps, either with CLAN's overlap markers:  ⌈ ⌉  for the top row and  ⌋ ⌊ for the bottom row, or with square brackets [ and ] for both, the key point is to ensure that spaces are not used to 'fill in the gaps' to enhance the visual representation of the temporal relationships:
+
+For example, a pair of overlapping turns in [one of the CABNC transcripts](https://github.com/saulalbert/CABNC/blob/master/data/cabnc_chat/KBK_11.cha) could be re-transcribed manually like so:
+
+    *NOR:    those co⌈lours    ⌉ are- (.) ⌈n o t t̲ ̲o̲ ̲o̲ b a : d. they're no-
+    *CHR:                  ⌋hmm? ⌊             ⌋(hm) no problem the̲::̲re?
+
+([Listen to the audio here](http://bnc.phon.ox.ac.uk/data/021A-C0897X0020XX-AAZZP0.wav?t=421.000,424.000))
+
+However, this would render 'not too bad' unrecoverable in a lexical search. Therefore please use something like this instead:
+
+    *NOR:  those co⌈lours  ⌉ are- (.) ⌈not   t̲o̲:̲:o  ba:̲d  they're no- 
+    *CHR:                ⌋hmm? ⌊            ⌋(hm) no problem the̲::̲re?
+
+The only compromise here is that the spacings will have to be added between words. In other cases where overlap may occur *within a word*, use the overlap markers to indicate the extent of the overlap e.g.:
+
+    *NOR:    °something's pressed h⌈ole⌉s for the::re°≈ 
+    *CHR:                                         ⌋°°Hm°°⌊ 
+
+instead of:
+
+    *NOR:    °something's pressed h⌈   ole   ⌉s for the::re°≈ 
+    *CHR:                                         ⌋°°Hm°°⌊ 
+
+
+## Variations from CHAT-CA
+
+If you are a CHAT-CA transcriber with expertise in maintaining machine readability of transcripts, please give feedback on this section of the document.
+
+This section discusses the ways that CHAT-CA-lite will vary from CHAT-CA's [use of novel machine-readable symbols](http://talkbank.org/CABank/codes.html) in place of traditional CA conventions. It focuses on the rationale for how Jeffersonian conventions can be translated into CHAT-CA algorithmically.
+
+As much as possible, the burden is placed on algorithmic approaches to reconciling differences between Jeffersonian conventions and CHAT-CA approaches to maximise the number of traditionally CA-trained transcribers who can get involved in the CABNC project.
 
 ### Capitalisation: 
 
@@ -62,3 +133,7 @@ A simple search/replace can shift all ⌉ ⌈ ⌋ and ⌊ out of any words they 
 ### Underscores: 
 
 These are used in standard CA to mark emphasis rather than loudness per se - so many follow Jefferson in using them to also mark pitch shifts within words in conjunction with colons as above. They can also be used in combination with ALL CAPS for emphatic shouting as opposed to just loud speech. I'm not sure I see the ambiguities here - more a matter of degrees. Underlined speech is loud/emphatic, ALL CAPS (or ◉) marked speech is louder, UNDERLINED ALL CAPS  is really loud. If CHAT-CA doesn't need use this level of distinction, both variants could be search/replaced with ◉ markers.
+
+## References
+
+* Hepburn, A. & Bolden, G. B. (2013) The Conversation Analytic Approach to Transcription in Sidnell, J. & Stivers, T. (Eds.)   *The Handbook of Conversation Analysis*, Wiley-Blackwell, 57-76
