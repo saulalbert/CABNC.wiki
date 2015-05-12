@@ -86,6 +86,22 @@ Jeffersonian transcriptions time 'beats' of silence to capture the way participa
 
 In general, any pause/gap time under 0.5 seconds can be transcribed as a micropause (.) - but it is worth re-listening to transcripts prior to publication or during analysis to make sure marked silences are not hearable as simple turn-transition gaps given the rate of surrounding talk.
 
+### Laughter within words
+
+Transcribing within-word laughter is complicated, but can be done effectively, usually using a mixture of caps (to indicate loudness shifts) and 'H' or 'h' to indicate breathiness. Again, this reduces the possibility of finding words in a search. 
+
+Also, if no ((laughter)) comment accompanies this transcription, it might be hard to find laughter in a large corpus.
+
+A good solution provided by CHAT-CA is to use the Ἡ (H with dasia) character in CLAN instead of a normal H, which can be filtered out in a lexical search. 
+
+    *NOR:    SἩἩo:: what.
+
+Alternatively, as with non-standard orthography, a replacement code can be used:
+
+    *NOR:    SHHo:: [: so] what.
+
+
+
 ## Variations from CHAT-CA
 
 If you are a CHAT-CA transcriber with expertise in maintaining machine readability of transcripts, please give feedback on this section of the document.
