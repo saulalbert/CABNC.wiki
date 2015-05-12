@@ -37,11 +37,11 @@ For the purposes of searching large corpora, it is essential to maintain the rec
 
 If a word sounds like it is being cut short (e.g. it sounds like "it's cos" instead of "it's because", you may be able to hear that it is actually pronounced by the participant, but simply spoken very fast, so consider using:
 
-    >>it's because<<.
+    >>it's because<<
 
 If, however, the participants themselves are making an issue of not sticking to standard pronunciation e.g. putting on an accent, doing reported speech, or the pronunciation is otherwise relevant interactionally, use this replacement format:
 
-    it's cos [: it's because].
+    it's cos [: it's because]
 
 A search by the TalkBank search engine can then target the replacement lexeme. 
 
