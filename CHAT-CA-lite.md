@@ -9,7 +9,7 @@ It is designed to be compatible with the CLAN transcription editor, and to enabl
 
 ### Methodology 
 
-This page outlines CHAT-CA-lite, concentrating on how it differs from both conventional Jeffersonian transcription and from the existing CHAT-CA format. The intention is to adhere as closely as possible to [Alexa Hepburn and Galina Bolden's 2013 chapter on transcription in the Handbook of Conversation Analysis](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription), while making sure that transcripts remain machine-readable.
+This page outlines CHAT-CA-lite, concentrating on how it differs from both conventional Jeffersonian transcription and from the existing CHAT-CA format. The intention is to adhere as closely as possible to [Alexa Hepburn and Galina Bolden's (2013) chapter on transcription in the Handbook of Conversation Analysis]*(https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription), while making sure that transcripts remain machine-readable.
 
 ### Request for comments
 
