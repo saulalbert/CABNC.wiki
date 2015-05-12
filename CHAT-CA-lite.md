@@ -68,11 +68,11 @@ instead of:
     *NOR:    °something's pressed h⌈  ole ⌉s for the::re°≈  
     *CHR:                          ⌊°°hm°°⌋ 
 
-### Timings  
+### Timings 
 
-Jeffersonian transcriptions sometimes use 'beat' timing to capture the way participant's timings are sensitive to each other's pacing of pauses,  gaps and lapses, the CABNC will have to standardise to maintain coherence across the corpus. Therefore please use machine timing - very easily done using CLAN - for CABNC transcripts. Published transcripts can be amended with beat-based timing.
+Jeffersonian transcriptions time 'beats' of silence to capture the way participant's timings are sensitive to the overall pace of talk during pauses,  gaps and lapses. However CABNC transcriptions will have to standardise to maintain coherence across the corpus. Therefore please use machine timing - very easily done using CLAN.
 
-In general, any pause/gap time under 0.5 seconds can be transcribed as a micropause (.) 
+In general, any pause/gap time under 0.5 seconds can be transcribed as a micropause (.) - but it is worth re-listening to transcripts prior to publication or during analysis to make sure marked silences are not hearable as simple turn-transition gaps given the rate of surrounding talk.
 
 ## Variations from CHAT-CA
 
