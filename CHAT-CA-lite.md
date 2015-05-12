@@ -102,7 +102,7 @@ However, there are also widely used CA conventions for pitch variation that use 
 
 * 	`fa̲:lling` contours underline followed by a colon
 * `	ri:̲sing` contours take underlined colons
-* 	within `wo̲:::̲rd` 'up-down-up' type contours do both.
+* 	within `wo̲:̲:rd` 'up-down-up' type contours do both.
 
 These could be mapped to ↗ rising to mid and ↘ falling to mid relatively easily. Multiple colons in a row could be easily search/replaced out, so I think all this can be considered non-harmful as I don't think it introduces harmful ambiguities. 
 
