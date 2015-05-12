@@ -69,6 +69,8 @@ instead of:
     *NOR:    °something's pressed h⌈  ole ⌉s for the::re°≈  
     *CHR:                          ⌊°°hm°°⌋ 
 
+Although the latter is clearly more readable in terms of a graphical representation - it renders the word 'holes' unsearchable. However, for publication, the data can always be re-arranged later for greater readability. 
+
 ### Timings 
 
 Jeffersonian transcriptions time 'beats' of silence to capture the way participant's timings are sensitive to the overall pace of talk during pauses,  gaps and lapses. However CABNC transcriptions will have to standardise to maintain coherence across the corpus. Therefore please use machine timing - very easily done using CLAN.
