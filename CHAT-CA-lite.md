@@ -108,7 +108,7 @@ These could be mapped to ↗ rising to mid and ↘ falling to mid relatively eas
 
 ### Latching: 
 
-The equals sign is generally used by heritage CA in place of CHAT-CA's double and triple wavy and triple equals signs. Given the placement of tiers, I don't think all CHAT-CA's differentiations are all necessary for the transcriber to make. A simple search could replace = to ≈ signs, and replace the second of two matched ≈  with a +≈. It would not be much more complicated to search for = or ≈ signs latched across another speaker tier's turn and replace them with ≋ and +≋. I don't think there is a risk of introducing irreconcilable ambiguities by using either = or ≈ in all these cases in CHAT-CA-lite  - but I may have misunderstood something about these distinctions.
+The equals sign is generally used by CA transcribers in place of CHAT-CA's double and triple wavy and triple equals signs. Given the placement of tiers, I don't think all CHAT-CA's differentiations are all necessary for the transcriber to make. A simple search could replace = to ≈ signs, and replace the second of two matched ≈  with a +≈. It would not be much more complicated to search for = or ≈ signs latched across another speaker tier's turn and replace them with ≋ and +≋. I don't think there is a risk of introducing irreconcilable ambiguities by using either = or ≈ in all these cases in CHAT-CA-lite  - but I may have misunderstood something about these distinctions.
 
 ### Angle brackets for faster and slower:
 
