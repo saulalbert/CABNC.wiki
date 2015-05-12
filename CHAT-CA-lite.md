@@ -43,7 +43,7 @@ If, however, the participants themselves are making an issue of not sticking to 
 
     it's cos [: it's because].
 
-A lexical search by the TalkBank search engine can then target the replacement lexeme. 
+A search by the TalkBank search engine can then target the replacement lexeme. 
 
 ### Overlaps
 
