@@ -48,25 +48,25 @@ When marking overlaps, either with CLAN's overlap markers:  ⌈ ⌉  for the top
 
 For example, a pair of overlapping turns in [one of the CABNC transcripts](https://github.com/saulalbert/CABNC/blob/master/data/cabnc_chat/KBK_11.cha) could be re-transcribed manually like so:
 
-    *NOR:    those co⌈lours    ⌉ are- (.) ⌈n o t t̲ ̲o̲ ̲o̲ b a : d. they're no-
-    *CHR:                  ⌋hmm? ⌊             ⌋(hm) no problem the̲::̲re?
+`*NOR:    those co⌈lours    ⌉ are- (.) ⌈n o t t̲ ̲o̲ ̲o̲ b a : d. they're no-``
+`*CHR:            ⌊hmm?     ⌋          ⌊(hm) no problem the̲::̲re?``
 
 ([Listen to the audio here](http://bnc.phon.ox.ac.uk/data/021A-C0897X0020XX-AAZZP0.wav?t=421.000,424.000))
 
 However, this would render 'not too bad' unrecoverable in a lexical search. Therefore please use something like this instead:
 
-    *NOR:  those co⌈lours  ⌉ are- (.) ⌈not   t̲o̲:̲:o  ba:̲d  they're no- 
-    *CHR:                ⌋hmm? ⌊            ⌋(hm) no problem the̲::̲re?
+`*NOR:  those co⌈lours  ⌉ are- (.) ⌈not   t̲o̲:̲:o  ba:̲d  they're no- `
+`*CHR:          ⌊hmm?   ⌋          ⌊(hm) no problem the̲::̲re?`
 
 The only compromise here is that the spacings will have to be added between words. In other cases where overlap may occur *within a word*, use the overlap markers to indicate the extent of the overlap e.g.:
 
-    *NOR:    °something's pressed h⌈ole⌉s for the::re°≈ 
-    *CHR:                                         ⌋°°Hm°°⌊ 
+`*NOR:    °something's pressed h⌈ole⌉s for the::re°≈ `
+`*CHR:                          ⌊°°hm°°⌋` 
 
 instead of:
 
-    *NOR:    °something's pressed h⌈   ole   ⌉s for the::re°≈ 
-    *CHR:                                         ⌋°°Hm°°⌊ 
+`*NOR:    °something's pressed h⌈  ole ⌉s for the::re°≈ `
+`*CHR:                          ⌊°°hm°°⌋` 
 
 
 ## Variations from CHAT-CA
