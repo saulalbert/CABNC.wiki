@@ -82,7 +82,7 @@ A search by the TalkBank search engine can then target the replacement lexeme.
 
 ### Timings 
 
-Jeffersonian transcriptions time 'beats' of silence to capture the way participant's timings are sensitive to the overall pace of talk during pauses,  gaps and lapses. However CABNC transcriptions will have to standardise to maintain coherence across the corpus. Therefore please use machine timing - very easily done using CLAN.
+Jeffersonian transcriptions time 'beats' of silence to capture the way participants' timings are sensitive to the overall pace of talk during pauses,  gaps and lapses. However CABNC transcriptions will have to standardise to maintain coherence across the corpus. Therefore please use machine timing - very easily done using CLAN.
 
 In general, any pause/gap time under 0.5 seconds can be transcribed as a micropause (.) - but it is worth re-listening to transcripts prior to publication or during analysis to make sure marked silences are not hearable as simple turn-transition gaps given the rate of surrounding talk.
 
