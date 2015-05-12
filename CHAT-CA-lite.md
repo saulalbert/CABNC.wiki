@@ -43,6 +43,8 @@ If, however, the participants themselves are making an issue of not sticking to 
 
     it's cos [: it's because].
 
+A lexical search by the TalkBank search engine can then target the replacement lexeme. 
+
 ### Overlaps
 
 When marking overlaps, either with CLAN's overlap markers:  ⌈ ⌉  for the top row and  ⌋ ⌊ for the bottom row, or with square brackets [ and ] for both, the key point is to ensure that spaces are not used to 'fill in the gaps' to enhance the visual representation of the temporal relationships:
