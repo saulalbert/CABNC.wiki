@@ -104,7 +104,7 @@ For lowercase laugh-tokens, ħ could be used instead of 'h'.
 
 Even laugh-token strings that include vowels: e.g.: huh/hah/heh/hih could be filtered out if rendered as ħuħ/ħaħ/ħeħ/ħiħ or ἩuἩ/ἩaἩ/ἩeἩ/ἩiἩ or some combination of these:
 
-    ħiħyeaħħ
+    ħiħyeahħ
 
 Although, a ((laughter)) comment can also be used, use of these characters to mark laughter would make it easier find episodes of laughter, within-word laughter and laughter-within-words in a large corpus.
 
