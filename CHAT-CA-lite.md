@@ -86,20 +86,31 @@ Jeffersonian transcriptions time 'beats' of silence to capture the way participa
 
 In general, any pause/gap time under 0.5 seconds can be transcribed as a micropause (.) - but it is worth re-listening to transcripts prior to publication or during analysis to make sure marked silences are not hearable as simple turn-transition gaps given the rate of surrounding talk.
 
-### Laughter within words
+### Laughter within words and words within laughter
 
-Transcribing within-word laughter is complicated, but can be done effectively, usually using a mixture of caps (to indicate loudness shifts) and 'H' or 'h' to indicate breathiness. Again, this reduces the possibility of finding words in a search. 
+Laughter-within-words in CA transcription use strings of either h or H in parentheses e.g.: 
 
-Also, if no ((laughter)) comment accompanies this transcription, it might be hard to find laughter in a large corpus.
+    ye(hh)s
 
-A good solution provided by CHAT-CA is to use the Ἡ (H with dasia) character in CLAN instead of a normal H, which can be filtered out in a lexical search. 
+If used consistently, this is relatively simple to filter out algorithmically, so no special alteration to existing practices is necessary to maintain lexical recoverability in a search.
 
-    *NOR:    SἩἩo:: what.
+Words-within-laughter however are more complex e.g.: 
+
+    hihyeahh
+
+A minimal adaptation to existing practices would involve using Ἡ (H with dasia) - already one of the [CHAT-CA symbols easily available via keyboard shortcuts in CLAN](http://talkbank.org/CABank/codes.html).
+
+For lowercase laugh-tokens, ħ could be used instead of 'h'. 
+
+Even laugh-token strings that include vowels: e.g.: huh/hah/heh/hih could be filtered out if rendered as ħuħ/ħaħ/ħeħ/ħiħ or ἩuἩ/ἩaἩ/ἩeἩ/ἩiἩ or some combination of these:
+
+    ħiħyeaħħ
+
+Although, a ((laughter)) comment can also be used, use of these characters to mark laughter would make it easier find episodes of laughter, within-word laughter and laughter-within-words in a large corpus.
 
 Alternatively, as with non-standard orthography, a replacement code can be used:
 
-    *NOR:    SHHo:: [: so] what.
-
+    hihyeahh [: yeah] 
 
 
 ## Variations from CHAT-CA
