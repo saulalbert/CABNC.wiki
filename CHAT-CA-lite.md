@@ -26,10 +26,9 @@ The conventions outlined in [Hepburn & Bolden (2013)](https://www.academia.edu/1
 
 The modifications to those guidelines to conform to CHAT-CA-lite are as follows:
 
-###  Turn-initial capitalisation.
+###  TCU-initial capitalisation.
 
-Using turn-initial capitalisation can make your transcripts more lay-readable, but it introduces ambiguities into the transcript that cannot be resolved in computational analysis. Do not capitalise the first word in each turn - CABNC transcripts can be modified for publication in a separate document or collections file.
-
+TCU-initial capitalisation is analytically useful for CA, but introduces ambiguities into the transcript that cannot be resolved straight-forwardly in computational analysis. This is an issue that will need further discussion about computational solutions, and possibly additional markup for TCU-beginnings as opposed to capitalization of names etc.
 
 ### Overlaps
 
@@ -67,9 +66,7 @@ Although the latter is clearly more readable in terms of a graphical representat
 
 ### Non-standard orthography
 
-For the purposes of searching large corpora, it is essential to maintain the recoverability of lexemes. Therefore, please try to stick to to standard orthography. However, there are some cases where non-standard orthography may be required:
-
-#### Some considerations:
+For the purposes of searching large corpora, it is essential to maintain the recoverability of lexemes. Therefore, only use non-standard orthography when absolutely necessary to capture the detail of a person's speech.
 
 If a word sounds like it is being cut short (e.g. it sounds like "it's cos" instead of "it's because", you may be able to hear that it is actually pronounced by the participant, but simply spoken very fast, so consider using:
 
@@ -83,9 +80,14 @@ A search by the TalkBank search engine can then target the replacement lexeme.
 
 ### Timings 
 
-Jeffersonian transcriptions time 'beats' of silence to capture the way participants' timings are sensitive to the overall pace of talk during pauses,  gaps and lapses. However CABNC transcriptions will have to standardise to maintain coherence across the corpus. Therefore please use machine timing - very easily done using CLAN.
+CABNC timing uses both objective machine timing and [[Jeffersonian timing of 'beats']] approximated by analysts relative to the pace of surrounding talk.
 
-In general, any pause/gap time under 0.5 seconds can be transcribed as a micropause (.) - but it is worth re-listening to transcripts prior to publication or during analysis to make sure marked silences are not hearable as simple turn-transition gaps given the rate of surrounding talk.
+* Jeffersonian 'beats' of silence are marked using single parentheses e.g.: (1.0) - denoting 1 'beat' of silence.
+* Objective machine-measured timings can be associated with these more subjective measurements using the bullet delimited duration time-codes produced by CLAN. e.g.: •1094676_1095860• - denoting a duration of 1184 ms or 1.184 seconds.
+
+In this case, 1.0 'beats' equates to 1.184 s of silence - given a 'normal' pace of surrounding talk. As a rule of thumb, try to round up/down based on whether the talk is slow or fast, and always subtract approximately 0.2 ms. to account for the standard turn-transition time when measuring Jeffersonian 'beats', so a 1184 millisecond pause would be transcribed as (1.0), which might be marked in the transcript as •1094676_1095860•
+
+In general, any pause/gap time under 0.5 seconds (once the 0.2 seconds has been subtracted) can be transcribed as a micropause like so: (.), although may still be marked up with a machine-timing e.g.: •1024676_1024870•. - denoting 194 ms or approximately 0.2 s of silence.
 
 ### Laughter within words and words within laughter
 
@@ -124,7 +126,7 @@ As much as possible, the burden is placed on algorithmic approaches to reconcili
 
 ### Capitalisation: 
 
-Most CA transcripts follow Jefferson in using turn-initial (not sentence initial) capitalization - though not consistently. I've heard this explained  in terms of it being more readable by lay people, but also by CA researchers scanning a transcript visually. However, this introduces significant ambiguities (especially if also marking loudness using capitals too), so the guidelines will request that transcribers do not capitalise turn-initiations. Having said that, the BNC  uses sentence-initial capitalization so to start with, all the automated CHAT-CA files will be capitalised in this way to begin with.
+Most CA transcripts follow Jefferson in using [[TCU]]-initial (not sentence initial) capitalization. This introduces significant ambiguities - especially if also marking loudness using capitals, so CHAT CA lite will have to come up with some way of disambiguating TCU-initiation capitalisations from other kinds of capitalization. 
 
 ### Round parentheses for doubtful transcriptions: 
 
@@ -165,7 +167,11 @@ I see CA transcripts use °degrees° to mark quiet talk, °°double degrees°° 
 
 ### Non-standard orthography
 
-I appreciate some of the arguments for it, I use it sparingly myself to mark participants doing 'putting on an accent' but I see no sensible alternative other than requiring standard orthography for CABNC transcripts to remain lexically searchable. Researchers can modify their transcripts to include participant-relevant variations in pronunciation later.
+CA transcribers use non-standard orthography, but replacement lexemes e.g.: 
+
+     it's cos [: it's because]
+
+Should solve this problem. If the transcript becomes unacceptably unreadable as a result of so many replacement markings, it might be useful to use an alternate track in the transcript. This will need to be investigated more thoroughly.
 
 ### Loudness with ALL CAPS: 
 
