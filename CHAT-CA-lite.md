@@ -1,5 +1,6 @@
 This document is a request for comments and a description of a proposed transcription format for the CABNC project. Please give feedback by [submitting an issue via github](https://help.github.com/articles/creating-an-issue/) or emailing [saul.albert@gmail.com](mailto:saul.albert@gmail.com).
 
+See [[comments on earlier versions of CHAT CA lite]].
 
 ## Overview of CHAT-CA-lite
 
