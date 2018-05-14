@@ -74,7 +74,7 @@ If a word sounds like it is being cut short (e.g. it sounds like "it's cos" inst
 
 If, however, the participants themselves are making an issue of not sticking to standard pronunciation e.g. putting on an accent, doing reported speech, or the pronunciation is otherwise relevant interactionally, use this replacement format:
 
-    it's cos [: it's because]
+    it's cos [: because]
 
 A search by the TalkBank search engine can then target the replacement lexeme. 
 
