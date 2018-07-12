@@ -1,5 +1,7 @@
 This document is a request for comments and a description of a proposed transcription format for the CABNC project. Please give feedback by [submitting an issue via github](https://help.github.com/articles/creating-an-issue/) or emailing [saul.albert@gmail.com](mailto:saul.albert@gmail.com).
 
+NB: A New version of CHAT-CA-lite is underway to bring it into line with the recommendations in [Hepburn & Bolden 2017](https://us.sagepub.com/en-us/nam/transcribing-for-social-research/book237847). This wiki will be updated with a new version in summer/fall 2018 following [ICCA2018](icca2018.org).
+
 See [[comments on earlier versions of CHAT CA lite]].
 
 ## Overview of CHAT-CA-lite
