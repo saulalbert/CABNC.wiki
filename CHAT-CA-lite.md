@@ -13,7 +13,7 @@ When transcribing in CAlite make sure your turn-beginnings also start with a new
 
 #### Explanation
 
-TCU-initial capitalisation is analytically useful for CA (marking turn-beginnings), but introduces ambiguities into the transcript that cannot be resolved straight-forwardly in computational analysis. The [jeffersonize](https://github.com/HiLabTufts/jeffersonize) converts the first letter in each new speaker line into a capital when going from CHAT to CAlite, and simply reverses that process when going from CAlite to CHAT). 
+TCU-initial capitalisation is analytically useful for CA (marking turn-beginnings), but introduces ambiguities into the transcript that cannot be resolved straight-forwardly in computational analysis. The [jeffersonize](https://github.com/HiLabTufts/jeffersonize) script converts the first letter in each new speaker line into a capital when going from CHAT to CAlite, and simply reverses that process when going from CAlite to CHAT). 
 
 #### Example
 
