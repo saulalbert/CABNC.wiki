@@ -1,4 +1,4 @@
-CHAT-CA-lite is a computer-readable transcription format that sticks as closely as possible to the visual appearance and widespread conventions of  [Jeffersonian CA transcription](http://homepages.lboro.ac.uk/~ssca1/notation.htm). 
+CHAT-CA-lite is a computer-readable transcription format that sticks as closely as possible to the visual appearance and widespread conventions of traditional [Jeffersonian CA transcription](http://ca-tutorials.lboro.ac.uk/notation.htm). 
 
 It is designed to be compatible with the CLAN transcription editor, and to enable automatic conversion to [CHAT-CA](http://talkbank.org/CABank/codes.html) and other formats such as ELAN (already enabled by the CLAN project)
 
