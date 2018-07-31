@@ -7,7 +7,7 @@ The following constraints apply to the transcription conventions outlined in [He
 
 ###  TCU-initial capitalisation.
 
-In CA transcription, new TCUs start with a capital letter (Hepburn & Bolden 2018 pp.55-57).
+In CA transcription, new TCUs start with a capital letter (Hepburn & Bolden 2017 pp.55-57).
 
 When transcribing in CAlite make sure your turn-beginnings also start with a newline.
 
