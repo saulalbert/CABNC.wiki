@@ -7,7 +7,23 @@ The following constraints apply to the transcription conventions outlined in [He
 
 ###  TCU-initial capitalisation.
 
-TCU-initial capitalisation is analytically useful for CA, but introduces ambiguities into the transcript that cannot be resolved straight-forwardly in computational analysis. This is an issue that will need further discussion about computational solutions, and possibly additional markup for TCU-beginnings as opposed to capitalization of names etc.
+In CA transcription, new TCUs start with a capital letter (Hepburn & Bolden 2018 pp.55-57).
+
+When transcribing in CAlite make sure your turn-beginnings also start with a newline.
+
+#### Explanation
+
+TCU-initial capitalisation is analytically useful for CA (marking turn-beginnings), but introduces ambiguities into the transcript that cannot be resolved straight-forwardly in computational analysis. The [jeffersonize](https://github.com/HiLabTufts/jeffersonize) converts the first letter in each new speaker line into a capital when going from CHAT to CAlite, and simply reverses that process when going from CAlite to CHAT). 
+
+#### Example
+
+example here.
+
+
+example:
+
+q
+
 
 ### Overlaps
 
