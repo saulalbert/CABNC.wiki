@@ -2,13 +2,8 @@ This page documents a set of constraints on [full Jeffersonian transcription](ht
 
 For details of how these constraints were developed, see [[comments on earlier versions of CHAT CA lite]] and an [[an overview of CHAT-CA-lite]].
 
-## Guidelines for transcribers
+The following constraints apply to the transcription conventions outlined in [Hepburn & Bolden (2013)](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription) and [Hepburn & Bolden (2017)](https://us.sagepub.com/en-us/nam/transcribing-for-social-research/book237847).
 
-If you are a CA transcriber using Jeffersonian transcription, please give feedback on this section of the document.
-
-The conventions outlined in [Hepburn & Bolden (2013)](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription) are the basis for these guidelines. Please refer to that document for basic transcription conventions.
-
-The modifications to those guidelines to conform to CHAT-CA-lite are as follows:
 
 ###  TCU-initial capitalisation.
 
