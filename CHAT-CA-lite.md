@@ -1,6 +1,4 @@
-This page documents a set of constraints on [full Jeffersonian transcription](https://us.sagepub.com/en-us/nam/transcribing-for-social-research/book237847) that CA transcribers should adopt to be able to convert their transcripts into computer-readable CHAT format using the [jeffersonize](https://github.com/HiLabTufts/jeffersonize) script in order to be able to upload them to the CABNC.
-
-For details of how these constraints were developed, see [[comments on earlier versions of CHAT CA lite]] and an [[an overview of CHAT-CA-lite]].
+This page documents a set of constraints on [full Jeffersonian transcription](https://us.sagepub.com/en-us/nam/transcribing-for-social-research/book237847) that CA transcribers should adopt to be able to convert their transcripts into computer-readable CHAT format using the [jeffersonize](https://github.com/HiLabTufts/jeffersonize) script.
 
 The following constraints apply to the transcription conventions outlined in [Hepburn & Bolden (2013)](https://www.academia.edu/1128693/Hepburn_A._and_Bolden_G._2013_._The_conversation_analytic_approach_to_transcription) and [Hepburn & Bolden (2017)](https://us.sagepub.com/en-us/nam/transcribing-for-social-research/book237847).
 
