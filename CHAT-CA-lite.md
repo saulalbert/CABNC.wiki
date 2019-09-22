@@ -15,13 +15,9 @@ TCU-initial capitalisation is analytically useful for CA (marking turn-beginning
 
 #### Example
 
-example here.
+ *SP1:	This is an example of a turn in CAlite. 
 
-
-example:
-
-q
-
+ *SP1:	this is the same example in CHAT.
 
 ### Overlaps
 
