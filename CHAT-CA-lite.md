@@ -90,7 +90,7 @@ Words-within-laughter however are more complex e.g.:
 
     hihyeahh
 
-A minimal adaptation to existing practices would involve using Ἡ (H with dasia) - already one of the [CHAT-CA symbols easily available via keyboard shortcuts in CLAN](http://talkbank.org/CABank/codes.html).
+A minimal adaptation to existing practices would involve using Ἡ (H with dasia) - already one of the [CHAT-CA symbols easily available via keyboard shortcuts in CLAN](https://ca.talkbank.org/codes.html).
 
 For lowercase laugh-tokens, ħ could be used instead of 'h'. 
 
@@ -109,7 +109,7 @@ Alternatively, as with non-standard orthography, a replacement code can be used:
 
 If you are a CHAT-CA transcriber with expertise in maintaining machine readability of transcripts, please give feedback on this section of the document.
 
-This section discusses the ways that CHAT-CA-lite will vary from CHAT-CA's [use of novel machine-readable symbols](http://talkbank.org/CABank/codes.html) in place of traditional CA conventions. It focuses on the rationale for how Jeffersonian conventions can be translated into CHAT-CA algorithmically.
+This section discusses the ways that CHAT-CA-lite will vary from CHAT-CA's [use of novel machine-readable symbols](https://ca.talkbank.org/codes.html) in place of traditional CA conventions. It focuses on the rationale for how Jeffersonian conventions can be translated into CHAT-CA algorithmically.
 
 As much as possible, the burden is placed on algorithmic approaches to reconciling differences between Jeffersonian conventions and CHAT-CA approaches to maximise the number of traditionally CA-trained transcribers who can get involved in the CABNC project.
 
